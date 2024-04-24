@@ -1,7 +1,7 @@
 1a. Company Name of Fictitious Company (make it a name you would like --treat this like a real startup). Remember this must be a tech company.
 
 Our company is named GuardianTech which offers Cyber Security services and products to the public such as scanning software, cloud security, encryption.
-B. Long-Term Vision Statement - write in full paragraphs not bullets a statement that addresses each of the questions below. Goals: what are the goals?
+1B. Long-Term Vision Statement - write in full paragraphs not bullets a statement that addresses each of the questions below. Goals: what are the goals?
 
 Our goal is to create a product / service that protects users from the increasing and complex cyber attacks waiting to happen. Our number one priority is to ensure that customers feel that their data is secure and protected 24/7
 Idea Origination: where did your idea come from ( a class, a job, a need)?

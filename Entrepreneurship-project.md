@@ -72,3 +72,7 @@ C.4: Ethical Safeguards. For each OKR and its Ethical Impact(s)/Issue(s) you are
 1. (Enhance Threat Detection and Response Capabilities)Our safeguards are to Implement strict data privacy protocols and conduct regular audits to ensure compliance with privacy laws, Utilize anonymization and encryption techniques to protect sensitive data, and Establish an ethics review board to oversee the development and implementation of AI systems, ensuring ethical considerations are integrated into the process.
 2. (Expand Market Reach and Customer Base)Some safeguards for this issue are to develop and adhere to a standardized set of cybersecurity and service quality benchmarks for all markets, regardless of local regulations. Conduct thorough market research and risk assessments before entering new markets to understand local regulations and cultural sensitivities. Collaborate with local stakeholders and regulatory bodies to ensure that the company's expansion aligns with local needs and standards.
 3. (Foster a Culture of Innovation and Ethical Responsibility)The safeguards we created for this issue is to Incorporate ethics into the core curriculum of employee training programs, emphasizing responsible use of knowledge and skills, implement strict guidelines and protocols for handling and sharing sensitive information, both internally and externally, and to create a whistleblower policy and anonymous reporting channels to encourage employees to report unethical behavior without fear of retaliation.
+
+
+- Link to YouTube video 
+https://youtu.be/wwSTyQUX6qo

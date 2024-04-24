@@ -29,6 +29,7 @@ C.2: Metrics: how to measure success metrics/measurables on EACH of your OKRs fo
 1. (Enhance Threat Detection and Response Capabilities) A way we want to track our progress is by measuring the percentage of new cyber threats detected by our system, setting a baseline and tracking the improvement towards a 40% increase goal.
 2. (Expand Market Reach and Customer Base) Our progress will be tracked by the number of new clients, the number of new markets entered, and the percentage increase in annual recurring revenue.
 3. (Foster a Culture of Innovation and Ethical Responsibility)Success will be measured by the completion rate of training programs, the number of awareness initiative participants, and the percentage increase in employee satisfaction.We are dedicated to ensuring that our training and awareness initiatives promote responsible and ethical use of cybersecurity knowledge and avoid disseminating sensitive information that could be misused.
+
 C.3: Ethical Impact(s)/Issue(s). For each OKR discuss the ethical impact/issues that can arise related to this outcome for your entrepreneur startup.
 
 1. (Enhance Threat Detection and Response Capabilities) We understand that privacy concerns and date misuse with AI - powered systems raises concerns

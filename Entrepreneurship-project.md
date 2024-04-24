@@ -35,6 +35,7 @@ C.3: Ethical Impact(s)/Issue(s). For each OKR discuss the ethical impact/issues 
 1. (Enhance Threat Detection and Response Capabilities) We understand that privacy concerns and date misuse with AI - powered systems raises concerns
 2. (Expand Market Reach and Customer Base) An ethical issue with this objective is Compromising service quality or data security standards in new markets; exploitation of less-regulated markets
 3. (Foster a Culture of Innovation and Ethical Responsibility)An ethical impact that may arise is the misuse of cybersecurity knowledge; dissemination of sensitive information.
+
 C.4: Ethical Safeguards. For each OKR and its Ethical Impact(s)/Issue(s) you are to develop safeguards on how to avoid or reduce the ethical impacts.
 
 1. (Enhance Threat Detection and Response Capabilities)Our safeguards are to Implement strict data privacy protocols and conduct regular audits to ensure compliance with privacy laws, Utilize anonymization and encryption techniques to protect sensitive data, and Establish an ethics review board to oversee the development and implementation of AI systems, ensuring ethical considerations are integrated into the process.

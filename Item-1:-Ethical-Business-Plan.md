@@ -74,5 +74,3 @@ C.4: Ethical Safeguards. For each OKR and its Ethical Impact(s)/Issue(s) you are
 3. (Foster a Culture of Innovation and Ethical Responsibility)The safeguards we created for this issue is to Incorporate ethics into the core curriculum of employee training programs, emphasizing responsible use of knowledge and skills, implement strict guidelines and protocols for handling and sharing sensitive information, both internally and externally, and to create a whistleblower policy and anonymous reporting channels to encourage employees to report unethical behavior without fear of retaliation.
 
 
-- Link to YouTube video 
-https://youtu.be/wwSTyQUX6qo

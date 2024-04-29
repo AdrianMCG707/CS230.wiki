@@ -6,7 +6,7 @@ Here at GuardianTech, we want to be thought of as a company of integrity and inn
 
 With our customer-centric vision, we want to give our clients the reassurance that we will handle the complex logistics of maintaining a safe and secure digital environment, where their sensitive data can travel through safely 24/7 with minimal interruptions. We promote a collaborative work environment between our workforce and our clients, as well as other contracted companies such as our clients’ internet service providers, electric utility companies, and other IT companies associated with maintaining their networks.
 
-Most importantly, we promote a work culture of accountability. While our duty is to safeguard our client’s sensitive data from external or internal threats, we also want to raise awareness to the general public the importance of the growing threats to network security, and how we can take accountability as a society to keep the digital world safe.
+Most importantly, we promote a work culture of accountability. We’ve seen many examples of companies being negligent with their network integrity, resulting in data breaches, costing them millions of dollars in legal fees. The overall purpose of our services, is to prevent these situations from happening to our clients. While our duty is to safeguard their sensitive data from external/internal threats, we also want to raise awareness to our clients, the importance of accountability in the digital world. By emphasizing the serious implications of these growing network security threats, and what they can do to mitigate them. 
 
 _**2B. Motivation**_
 
